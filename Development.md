@@ -10,11 +10,11 @@ Unfortunately because WATO isn't using a business plan there are no custom task 
 
 Title your pull requests 
 
-> ID - Description of Changes
+> ID_Description_of_Changes
 
 For example:
 
-> 862jdxky3 - Finished Blog Page
+> 862jdxky3_Finished_Blog_Page
 
 List out a summary of your changes in the PR description and tag the lead as a reviewer.
 
